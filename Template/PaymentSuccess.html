@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt hàng thành công - PeShop</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; background-color: #f4f4f4;">
+    <table width="100%" cellpadding="0" cellspacing="0" style="background-color: #f4f4f4; padding: 40px 20px;">
+        <tr>
+            <td align="center">
+                <table width="100%" cellpadding="0" cellspacing="0" style="max-width: 560px; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); padding: 40px 30px; text-align: center;">
+                            <div style="width: 70px; height: 70px; background: rgba(255,255,255,0.2); border-radius: 50%; margin: 0 auto 16px; line-height: 70px;">
+                                <span style="color: #fff; font-size: 36px;">✓</span>
+                            </div>
+                            <h1 style="color: #ffffff; font-size: 24px; margin: 0 0 8px; font-weight: 600;">Đặt hàng thành công!</h1>
+                            <p style="color: rgba(255,255,255,0.9); font-size: 15px; margin: 0;">Cảm ơn bạn đã mua sắm tại PeShop</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Content -->
+                    <tr>
+                        <td style="padding: 32px 30px;">
+                            
+                            <!-- Greeting -->
+                            <p style="color: #374151; font-size: 16px; margin: 0 0 24px; line-height: 1.6;">
+                                Xin chào <strong>{CustomerName}</strong>,<br>
+                                Đơn hàng của bạn đã được xác nhận. Chúng tôi sẽ giao hàng sớm nhất có thể.
+                            </p>
+                            
+                            <!-- Order Info -->
+                            <div style="background: #f8fafc; border-radius: 12px; padding: 20px; margin: 0 0 24px;">
+                                <table width="100%" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding: 8px 0; color: #6b7280; font-size: 14px;">Ngày đặt:</td>
+                                        <td style="padding: 8px 0; color: #374151; font-size: 14px; text-align: right; font-weight: 600;">{OrderDate}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 8px 0; color: #6b7280; font-size: 14px;">Thanh toán:</td>
+                                        <td style="padding: 8px 0; color: #374151; font-size: 14px; text-align: right; font-weight: 600;">{PaymentMethod}</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            
+                            <!-- Items placeholder -->
+                            {Items}
+                            
+                            <!-- Shipping Info -->
+                            <div style="background: #ecfdf5; border-left: 4px solid #10b981; padding: 16px; border-radius: 8px; margin: 0 0 24px;">
+                                <p style="color: #065f46; font-size: 14px; margin: 0; font-weight: 600;">Giao den:</p>
+                                <p style="color: #047857; font-size: 14px; margin: 8px 0 0; line-height: 1.6;">
+                                    {RecipientName} • {RecipientPhone}<br>
+                                    {ShippingAddress}
+                                </p>
+                            </div>
+                            
+                            <!-- Summary -->
+                            <div style="background: #1f2937; border-radius: 12px; padding: 20px; color: #fff;">
+                                <table width="100%" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding: 6px 0; color: #9ca3af; font-size: 14px;">Tạm tính:</td>
+                                        <td style="padding: 6px 0; color: #fff; font-size: 14px; text-align: right;">{SubTotal}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 6px 0; color: #9ca3af; font-size: 14px;">Phí ship:</td>
+                                        <td style="padding: 6px 0; color: #fff; font-size: 14px; text-align: right;">{ShippingFee}</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 6px 0; color: #9ca3af; font-size: 14px;">Giảm giá:</td>
+                                        <td style="padding: 6px 0; color: #34d399; font-size: 14px; text-align: right;">-{Discount}</td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="2" style="padding: 12px 0 0; border-top: 1px solid #374151;"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 6px 0; color: #fff; font-size: 16px; font-weight: 600;">Tổng cộng:</td>
+                                        <td style="padding: 6px 0; color: #34d399; font-size: 20px; text-align: right; font-weight: 700;">{TotalAmount}</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            
+                            <!-- CTA Button -->
+                            <div style="text-align: center; margin: 28px 0 0;">
+                                <a href="{OrderTrackingUrl}" style="display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #fff; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px;">
+                                    Theo dõi đơn hàng →
+                                </a>
+                            </div>
+                            
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style="background: #f9fafb; padding: 24px 30px; text-align: center; border-top: 1px solid #e5e7eb;">
+                            <p style="color: #9ca3af; font-size: 13px; margin: 0 0 8px;">
+                                Cần hỗ trợ? Liên hệ <a href="mailto:support@peshop.com" style="color: #10b981; text-decoration: none;">support@peshop.com</a>
+                            </p>
+                            <p style="color: #9ca3af; font-size: 12px; margin: 0;">
+                                © 2025 PeShop. Email tự động, vui lòng không trả lời.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
